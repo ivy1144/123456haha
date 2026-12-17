@@ -16,3 +16,11 @@
 - [Pixel Loom 像素织机](https://github.com/yangsir2077/pixel-loom)：支持 AI 创作的像素画与动画编辑器，导出 GIF 还能去白边。
 
 - [开源轻页 qingye-reader](https://github.com/wip3l/qingye-reader)：把书架做到极致的阅读 App，给我的书架找灵感。
+
+## 绘图与插画
+
+- [Kleki / Klecks](https://github.com/bitbof/klecks)：网页版画板，有图层、画笔防抖和线稿提取，适合拿草图试配色。[在线画板](https://kleki.com/)
+
+- [BeeRef](https://github.com/rbreu/beeref)：把参考图和配色放在同一块板上，还能把窗口浮在 PS 上方，边看边画。[官网下载](https://beeref.org/)
+
+- [p5.brush](https://github.com/acamposuribe/p5.brush)：用代码模拟水彩晕染、颜料颗粒和铅笔排线，适合参考手绘质感。[示例](https://p5-brush.cargo.site/)
